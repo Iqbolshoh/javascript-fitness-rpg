@@ -87,7 +87,7 @@ Users can:
 ## 📂 Project Structure
 
 ```text
-fitness-rpg-system/
+javascript-fitness-rpg/
 │
 ├── index.html
 ├── training.html
@@ -103,7 +103,7 @@ fitness-rpg-system/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/fitness-rpg-system.git
+git clone https://github.com/Iqbolshoh/javascript-fitness-rpg.git
 ```
 
 2. Open the project folder
