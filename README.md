@@ -2,7 +2,7 @@
 
 Turn workouts into **XP** and level up a real-life fitness character. 🎮 Fitness RPG is a small three-page web app: log a run, a workout or a hardcore session, watch the XP bar fill, and level up every 100 XP.
 
-Plain **HTML, CSS and JavaScript**. No build step, no dependencies. ⚡
+Plain **HTML, CSS and JavaScript**. No build step, no dependencies, no tracking: progress stays in your browser. ⚡
 
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
@@ -29,9 +29,12 @@ Plain **HTML, CSS and JavaScript**. No build step, no dependencies. ⚡
 - 🎮 **Three missions:** 🏃 Run (+10 XP), 💪 Workout (+20 XP) and 🔥 Hardcore (+50 XP).
 - ⚡ **Levels:** every 100 XP raises your level, and the leftover XP carries into the next one.
 - 📊 **Animated XP bar** with a green-to-cyan gradient.
-- 👤 **Player profile** with class, level, XP and an achievements card.
+- 👤 **Player profile** with class, level, XP, total XP and missions done.
+- 🏅 **Achievements that unlock:** First Workout (1 mission), Consistency Starter (10 missions) and XP Collector (500 XP); locked ones are greyed out with a 🔒.
+- 💾 **Progress is saved** in `localStorage`, so it survives reloads and is shared by every page.
 - 🌄 **Background slider:** three gym photos cross-fade every 4 seconds.
 - 🎨 **Dark glassmorphism UI:** blurred cards, a sticky blurred navbar and the Inter font.
+- 📱 **Mobile-friendly** layout down to 390 px.
 
 ## 📸 Screenshots
 
@@ -45,9 +48,15 @@ Plain **HTML, CSS and JavaScript**. No build step, no dependencies. ⚡
 | :---: | :---: |
 | ![Training page](./screenshots/training.webp) | ![Training with 80 XP](./screenshots/training-progress.webp) |
 
-| Level up | Player profile |
+| Level up | Progress kept after a reload |
 | :---: | :---: |
-| ![Level 2 reached](./screenshots/training-level-up.webp) | ![Profile page](./screenshots/profile.webp) |
+| ![Level 2 reached](./screenshots/training-level-up.webp) | ![Training after reload](./screenshots/training-after-reload.webp) |
+
+### 👤 Player Profile
+
+| New player, achievements locked | After six missions, first achievement unlocked |
+| :---: | :---: |
+| ![Profile page](./screenshots/profile.webp) | ![Profile after training](./screenshots/profile-after-training.webp) |
 
 ### 📱 Mobile (390 px)
 
@@ -60,7 +69,8 @@ Plain **HTML, CSS and JavaScript**. No build step, no dependencies. ⚡
 1. 🏠 Open **Home** to see the XP rules.
 2. ⚡ Go to **Training** and press a mission button after each real workout.
 3. 📈 Watch the XP bar fill. At 100 XP you reach the next level.
-4. 👤 Open **Profile** to see your class, level and achievements.
+4. 👤 Open **Profile** to see your level, total XP, missions done and which achievements are unlocked.
+5. 💾 Come back later: your progress is still there. To start over, clear this site's data in the browser.
 
 ## 🎯 XP and Levels
 
@@ -72,6 +82,12 @@ Plain **HTML, CSS and JavaScript**. No build step, no dependencies. ⚡
 
 - 🔁 Every **100 XP** = **+1 level**; the XP above 100 stays as progress toward the next level.
 - 📊 The XP bar width equals the current XP in percent.
+
+| Achievement | How to unlock |
+| --- | --- |
+| 🥉 First Workout | Complete 1 mission |
+| 🔥 Consistency Starter | Complete 10 missions |
+| ⚡ XP Collector | Earn 500 XP in total |
 
 ## 🚀 Getting Started
 
@@ -91,7 +107,7 @@ javascript-fitness-rpg/
 ├── training.html   # ⚡ Training Center: level, XP bar, mission buttons
 ├── profile.html    # 👤 Player profile and achievements
 ├── style.css       # 🎨 Glassmorphism theme, navbar, cards, XP bar, background slider
-├── script.js       # 🧠 XP and level logic, background slider
+├── script.js       # 🧠 XP, levels, achievements, localStorage, background slider
 └── screenshots/    # 📸 Images used in this README
 ```
 
@@ -99,7 +115,7 @@ javascript-fitness-rpg/
 
 - 🧱 **HTML5** for the three pages
 - 🎨 **CSS3**: `backdrop-filter` glass cards, gradients, transitions
-- ⚙️ **Vanilla JavaScript**: XP logic and the background slider
+- ⚙️ **Vanilla JavaScript**: XP logic, `localStorage` and the background slider
 - 🖼 **Unsplash** photos and the **Inter** font from Google Fonts
 
 ## 🤝 Contributing
@@ -107,6 +123,7 @@ javascript-fitness-rpg/
 Ideas and pull requests are welcome. 💡 Some directions:
 
 - 🏅 More missions and achievements
+- ♻️ A reset-progress button
 - 🔊 Sound and a level-up animation
 - 📅 A workout history with daily streaks
 
