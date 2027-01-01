@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Training · Fitness RPG</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -31,7 +33,7 @@
     <p>Level: <span id="level">1</span></p>
     <p>XP: <span id="xp">0</span>/100</p>
 
-    <div class="progress">
+    <div class="progress" role="progressbar" aria-label="XP to next level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
       <div id="bar"></div>
     </div>
   </div>
